@@ -1,0 +1,22 @@
+# Data files
+*.mat
+*.asv
+
+# Figure files
+*.fig
+
+# Image files
+*.jpg
+*.png
+*.gif
+
+# Video files
+*.mp4
+
+# Datasets
+dataset_with_gt/
+ObstructionFreePhotography_SIGGRAPH2015_Data/
+
+# OS
+.DS_Store
+Thumbs.db

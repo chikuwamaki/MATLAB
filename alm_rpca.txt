@@ -1,0 +1,4 @@
+function output = alm_rpca(F_mat, lambda, tol, maxIter)
+    function out = shrinkage_operator(x,tau)
+    
+end
