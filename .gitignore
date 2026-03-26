@@ -2,9 +2,6 @@
 *.mat
 *.asv
 
-# Figure files
-*.fig
-
 # Image files
 *.jpg
 *.png
